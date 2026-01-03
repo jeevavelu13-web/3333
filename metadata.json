@@ -1,0 +1,8 @@
+{
+  "name": "Zenith Institute of Technology Portal",
+  "description": "A comprehensive engineering college management system featuring academic performance tracking, campus AI assistant, and student resources.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
